@@ -21,7 +21,7 @@ redirect_from:
 I am Dongheon Lee, an Assistant Professor in the Department of Electrical, Information, and Communication Engineering (EICE), Pukyong National University (PKNU). I was formerly a Postdoc at KAIST and a Research Scientist Intern at <strong>Meta Reality Labs</strong> <img src="images/meta_logo.png" alt="Meta" width="20"/>. I am interested in speech and audio signal processing. Specifically, my research mainly focuses on <strong>sound source separation, speech recognition and audio generation</strong>, including real-time, on-device
 models. I obtained a Ph.D. (2025) and a B.S. (2020) at KAIST, advised by Prof. [Jung-Woo Choi](https://www.sound.kaist.ac.kr/).
 
-For more information, please refer to my [CV](https://drive.google.com/file/d/1YUmj9E4nSFn3Jlx8eMFLrMaY0GS96_fD/view?usp=sharing)
+For more information, please refer to my [CV](https://drive.google.com/file/d/1YUmj9E4nSFn3Jlx8eMFLrMaY0GS96_fD/view?usp=sharing) and [HEAR Lab webpage](https://sites.google.com/view/hearlab/home)
 
 # 📌 Research Interests
 - Audio Signal Processing
