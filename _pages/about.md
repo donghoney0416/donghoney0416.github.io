@@ -49,31 +49,19 @@ For more information, please refer to my [CV](https://drive.google.com/file/d/1Y
 - Mar.2014 - Feb.2016: Changwon Science Highschool<br>&emsp;&emsp;&emsp;Early Graduation
 
 # 📎 Selected Publications 
-[**9**] <span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Zhaoheng Ni, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta, "Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching," The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2026
+[**3**] <span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Zhaoheng Ni, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta, "Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching," The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2026
 
-[**8**] <span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta, "Spatial-Magnifier: Spatial upsampling for multichannel speech enhancement," Annual Conference of International Speech Communication Association (**Interspeech**) 2026
+[**2**] <span style="color:royalblue">**Dongheon Lee**</span>, Younghoo Kwon, Jung-Woo Choi, "DeepASA: An object-oriented one-for-all network for auditory scene analysis," The 39th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2025
 
-[**7**] <span style="color:royalblue">**Dongheon Lee**</span>, Younghoo Kwon, Jung-Woo Choi, "DeepASA: An object-oriented one-for-all network for auditory scene analysis," The 39th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2025
+[**1**] <span style="color:royalblue">**Dongheon Lee**</span>, Jung-Woo Choi, "DeFTAN-II: Efficient multichannel speech enhancement with subgroup processing," IEEE/ACM Transactions on Audio, Speech, and Language Processing (**IEEE/ACM TASLP**) 2024
 
-[**6**] <span style="color:royalblue">**Dongheon Lee**</span>, Jung-Woo Choi, "DeFT-Mamba: Multichannel universal sound separation and polyphonic audio classification," International Conference on Audio, Speech, Signal Processing (**ICASSP**) 2025 (oral)
-
-[**5**] <span style="color:royalblue">**Dongheon Lee**</span>, Jung-Woo Choi, "DeFTAN-II: Efficient multichannel speech enhancement with subgroup processing," IEEE/ACM Transactions on Audio, Speech, and Language Processing (**IEEE/ACM TASLP**) 2024
-
-[**4**] <span style="color:royalblue">**Dongheon Lee**</span>, Jung-Woo Choi, "DeFTAN-AA: Array geometry-agnostic multichannel speech enhancement," Annual Conference of International Speech Communication Association (**Interspeech**) 2024 (oral)
-
-[**3**] <span style="color:royalblue">**Dongheon Lee**</span>, Dayun Choi, Jung-Woo Choi, "DeFT-AN RT: Real-time multichannel speech enhancement using Dense Frequency Time Attentive Network and non-overlapping synthesis window," Annual Conference of International Speech Communication Association (**Interspeech**) 2023
-
-[**2**] <span style="color:royalblue">**Dongheon Lee**</span>, Jung-Woo Choi, "DeFT-AN: Dense Frequency-Time Attentive Network for multichannel speech enhancement," IEEE Signal Processing Letters (**IEEE SPL**) 2023
-
-[**1**] <span style="color:royalblue">**Dongheon Lee**</span>, Byeongho Jo, Jung-Woo Choi, "Direction-of-arrival estimation with blind surface impedance compensation for spherical microphone array", Journal of Acoustical Society of America Express Letters (**JASA EL**) 2021
-
-# 📝 Publications (13 publications, 12 first-author)
+# 📝 Publications (14 publications, 13 first-author)
 
 ## 2026
 <div class='paper-box'><div class='paper-box-image'><div class="badge">NeurIPS 2026</div><img src='images/NeurIPS2026.png' alt="sym" width="100%"></div>
 <div class='paper-box-text' markdown="1">
 
-[**C11**] [**Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**]([https://www.arxiv.org/pdf/2509.17247](https://arxiv.org/pdf/2611.11130))
+[**C11**] [**Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**](https://arxiv.org/pdf/2611.11130)
 
 <span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta
 
