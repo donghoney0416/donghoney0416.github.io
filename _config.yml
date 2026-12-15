@@ -22,14 +22,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Dongheon Lee"
-  avatar           : "images/Photo_DLee.png"
+  avatar           : "images/Photo_DLee.jpg"
   bio              : "Assistant Professor at PKNU | prev at Meta"
   location         : "Busan, Korea"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=G4WfN5EAAAAJ&hl=ko&oi=ao"
   email            : "donghen0115@kaist.ac.kr"
-  researchgate     :  "https://sites.google.com/view/hearlab/home"
+  researchgate     :  #"https://sites.google.com/view/hearlab/home"
   uri              :
   bitbucket        :
   codepen          :
