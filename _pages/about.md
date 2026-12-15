@@ -18,9 +18,10 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 😃 About me
-I am Dongheon Lee, a ML Engineer at SqueezeBits, formerly a research scientist intern at <strong>Meta Reality Labs</strong> <img src="images/meta_logo.png" alt="Meta" width="20"/> and a postdoctoral researcher at <strong>KAIST</strong> <img src="images/kaist_logo.png" alt="kaist" width="40"/>. My research mainly focuses on <strong>speech enhancement, separation, and audio generation</strong>, including real-time, on-device models. I am interested in AR/VR, and speech recognition. I obtained Ph.D. (2025) and B.S. (2020) at KAIST, advised by Professor [Jung-Woo Choi](https://www.sound.kaist.ac.kr/).
+I am Dongheon Lee, an Assistant Professor in the Department of Electrical, Information, and Communication Engineering (EICE), Pukyong National University (PKNU). I was formerly a Postdoc at KAIST and a Research Scientist Intern at <strong>Meta Reality Labs</strong> <img src="images/meta_logo.png" alt="Meta" width="20"/>. I am interested in speech and audio signal processing. Specifically, my research mainly focuses on <strong>sound source separation, speech recognition and audio generation</strong>, including real-time, on-device
+models. I obtained a Ph.D. (2025) and a B.S. (2020) at KAIST, advised by Prof. [Jung-Woo Choi](https://www.sound.kaist.ac.kr/).
 
-For more information, please refer to my [CV](https://drive.google.com/file/d/1B0LBaSnWeyDeiLNAHQc9kZekRBIcDNG7/view?usp=sharing)
+For more information, please refer to my [CV](https://drive.google.com/file/d/1YUmj9E4nSFn3Jlx8eMFLrMaY0GS96_fD/view?usp=sharing)
 
 # 📌 Research Interests
 - Audio Signal Processing
@@ -29,14 +30,15 @@ For more information, please refer to my [CV](https://drive.google.com/file/d/1B
 - Generative AI (Speech/Audio)
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Two papers accepted to <strong>IEEE VR workshop</strong>, 2027
+- *2026.12*: &nbsp;🎉 Invited talk at <strong>Meta Reality Labs, Télécom Paris</strong>, 2026
+- *2026.09*: &nbsp;🎉 One paper accepted to <strong>NeurIPS</strong>, 2026
+- *2025.09*: &nbsp;🎉 Join in <strong>Pukyong National University (PKNU)</strong> as Assistant Professor
 - *2026.06*: &nbsp;🎉 One paper accepted to <strong>Interspeech</strong>, 2026
-- *2025.09*: &nbsp;🎉 One paper accepted to <strong>NeurIPS</strong>, 2025
-- *2025.07*: &nbsp;🎉 <strong>1st rank</strong> in DCASE 2025 task 4: Spatial Semantic Segmentation of Sound Scenes
-- *2025.06*: &nbsp;🎉 Join in <strong>Meta Reality Labs</strong> as research scientist intern
 
 # 🏢 Work Experience
 
-- Jan.2026 - now: __SqueezeBits__<br>&emsp;&emsp;&emsp;ML Engineer
+- Jan.2026 - now: __Pukyong National University (PKNU)__<br>&emsp;&emsp;&emsp;Assistant Professor
 - Jun.2025 - Dec.2025: __Meta Reality Labs__<br>&emsp;&emsp;&emsp;Research Scientist Intern, hosted by [Juan Azcarreta](https://scholar.google.com/citations?user=-US9hjkAAAAJ&hl=en) and [Buye Xu](https://scholar.google.com/citations?user=EmGf8k0AAAAJ&hl=en), Generative model-based speech enhancement ([Interspeech 2026](https://arxiv.org/pdf/2605.04749))
 - Jun.2019 - Aug.2019: __SK Hynix__<br>&emsp;&emsp;&emsp;Research Intern, DRAN design (1st prize in internship project)
 
@@ -47,6 +49,8 @@ For more information, please refer to my [CV](https://drive.google.com/file/d/1B
 - Mar.2014 - Feb.2016: Changwon Science Highschool<br>&emsp;&emsp;&emsp;Early Graduation
 
 # 📎 Selected Publications 
+[**9**] <span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Zhaoheng Ni, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta, "Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching," The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2026
+
 [**8**] <span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta, "Spatial-Magnifier: Spatial upsampling for multichannel speech enhancement," Annual Conference of International Speech Communication Association (**Interspeech**) 2026
 
 [**7**] <span style="color:royalblue">**Dongheon Lee**</span>, Younghoo Kwon, Jung-Woo Choi, "DeepASA: An object-oriented one-for-all network for auditory scene analysis," The 39th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2025
@@ -66,6 +70,18 @@ For more information, please refer to my [CV](https://drive.google.com/file/d/1B
 # 📝 Publications (13 publications, 12 first-author)
 
 ## 2026
+<div class='paper-box'><div class='paper-box-image'><div class="badge">NeurIPS 2026</div><img src='images/NeurIPS2025.png' alt="sym" width="100%"></div>
+<div class='paper-box-text' markdown="1">
+
+[**C11**] [**Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**]([https://www.arxiv.org/pdf/2509.17247](https://arxiv.org/pdf/2611.11130))
+
+<span style="color:royalblue">**Dongheon Lee**</span>, Ashutosh Pandey, Sanjeel Parekh, Daniel Wong, Jacob Donley, Buye Xu, Juan Azcarreta
+
+The 40th Annual Conference on Neural Information Processing Systems (**NeurIPS**) 2026
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div class="badge">Interspeech 2026</div><img src='images/Interspeech2026.png' alt="sym" width="100%"></div>
 <div class='paper-box-text' markdown="1">
 
@@ -245,6 +261,10 @@ Journal of Acoustical Society of America Express Letters (**JASA EL**) 2021
 - *2024* Machine Learning and Big Data, Next-Generation ICT Research Center
 - *2023* On-device multichannel speech enhancement system, AICube
 - *2023* AI Specialized Training Program, KAIST-Hwaseong Hub
+- *2026* New Era of Deep Learning-based audio and speech signal processing, Changwon National University
+- *2026* Source separation and spatial audio rendering, ETRI
+- *2026* Efficient Spatial audio processing for AI applications, Meta
+- *2026* Spatial audio processing for speech enhancement, Télécom Paris
 
 # 🏆 Awards
 - 1st Rank (Winner) of DCASE 2025 Task 4: Spatial Semantic Segmentation of Sound Scenes (2025)
@@ -269,13 +289,17 @@ Journal of Acoustical Society of America Express Letters (**JASA EL**) 2021
 
 - IEEE Signal Processing Letters (**IEEE SPL**)
 
-# 📏 Teaching Assistant
+# 📏 Teaching
 
 - Signals and Systems, Mar. 2021 -- Feb. 2024
 
 - Audio Signal Processing, Feb. 2024 -- Jun. 2024
 
 - Individual Research, Mar. 2021 -- Aug. 2024
+
+- AI Programming, Sep. 2026 -- Dec. 2026
+
+- Computer Architecture, Sep. 2026 -- Dec. 2026
 
 # 🎏 Patent
 
