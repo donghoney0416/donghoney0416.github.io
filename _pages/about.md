@@ -70,7 +70,7 @@ For more information, please refer to my [CV](https://drive.google.com/file/d/1Y
 # 📝 Publications (13 publications, 12 first-author)
 
 ## 2026
-<div class='paper-box'><div class='paper-box-image'><div class="badge">NeurIPS 2026</div><img src='images/NeurIPS2025.png' alt="sym" width="100%"></div>
+<div class='paper-box'><div class='paper-box-image'><div class="badge">NeurIPS 2026</div><img src='images/NeurIPS2026.png' alt="sym" width="100%"></div>
 <div class='paper-box-text' markdown="1">
 
 [**C11**] [**Virtual-Flow: Virtual Microphone-based Speech Enhancement via Semi-supervised Flow Matching**]([https://www.arxiv.org/pdf/2509.17247](https://arxiv.org/pdf/2611.11130))
