@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Dongheon Lee"
-description              : "donghen0115@gmail.com"
+description              : "leedh0115@pknu.ac.kr"
 repository               : "RayeRen/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -22,14 +22,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Dongheon Lee"
-  avatar           : "images/DLee_.png"
-  bio              : "Research Scientist Intern at Meta | Ph.D at KAIST"
-  location         : "Daejeon, Korea"
+  avatar           : "images/Photo_DLee.png"
+  bio              : "Assistant Professor at PKNU | prev at Meta"
+  location         : "Busan, Korea"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=G4WfN5EAAAAJ&hl=ko&oi=ao"
   email            : "donghen0115@kaist.ac.kr"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
+  researchgate     :  "https://sites.google.com/view/hearlab/home"
   uri              :
   bitbucket        :
   codepen          :
